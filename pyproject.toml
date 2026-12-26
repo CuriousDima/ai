@@ -7,7 +7,7 @@ requires-python = ">=3.11"
 dependencies = [
     "accelerate>=1.12.0",
     "bertopic>=0.17.4",
-    "causal-conv1d>=1.7.0",
+    "bm25s>=0.3.17",
     "cuml-cu13==26.8",
     "datasets>=3.6.0",
     "diffuser>=0.0.1",
@@ -30,6 +30,7 @@ dependencies = [
     "pillow>=12.3.0",
     "plotly>=7.0.0",
     "protobuf>=6.31.1",
+    "pystemmer>=3.2.1",
     "quanto>=0.2.0",
     "ruff>=0.11.9",
     "seaborn>=0.13.2",

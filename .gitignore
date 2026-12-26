@@ -252,3 +252,5 @@ hugo.log
 ml-systems/data/base_embedding_after_on_cross_encoder_classification/
 ml-systems/out/
 inference/out/
+references/embeddings/
+references/models/
